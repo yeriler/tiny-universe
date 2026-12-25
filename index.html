@@ -1,0 +1,767 @@
+
+<!doctype html>
+<html lang="id">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#fff4f6">
+  <meta name="description" content="A little world made just for you — a birthday surprise.">
+  <title>A Little World About You ✿</title>
+  <link rel="stylesheet" href="css/style.css">
+  <script src="js/content.js" defer></script>
+  <script src="js/main.js" defer></script>
+</head>
+
+<body>
+  <div class="grain" aria-hidden="true"></div>
+  <div class="petals" id="petals" aria-hidden="true"></div>
+
+  <header class="topbar">
+    <a class="brand" href="#home">a little world <span>✿</span></a>
+
+    <nav aria-label="Navigasi utama">
+      <a href="#gallery">memories</a>
+      <a href="#little-things">20 things</a>
+      <a href="#letter">a letter</a>
+    </nav>
+  </header>
+
+  <main>
+    <!-- HERO -->
+    <section class="hero section" id="home">
+      <div class="hero-sparkle sparkle-one" aria-hidden="true">✧</div>
+      <div class="hero-sparkle sparkle-two" aria-hidden="true">✦</div>
+
+      <p class="eyebrow" id="heroEyebrow">A tiny universe made for you</p>
+      <p class="hero-kicker">to my favourite person</p>
+
+      <h1>Happy <em>20th</em><br>Birthday<span class="pink-dot">.</span></h1>
+
+      <p class="hero-subtitle">
+        Untuk <span id="recipientName">nama panggilan dia</span>,<br>
+        ada satu dunia kecil yang ingin aku tunjukkan.
+      </p>
+
+      <a class="enter-link" href="#gallery">
+        <span>enter your little world</span><b>↓</b>
+      </a>
+
+      <div class="hero-flower flower-left" aria-hidden="true">✿</div>
+      <div class="hero-flower flower-right" aria-hidden="true">✽</div>
+      <div class="scroll-note">SCROLL A LITTLE <span>↓</span></div>
+    </section>
+
+    <!-- INTRO -->
+    <section class="intro section narrow-section">
+      <p class="eyebrow">A WORLD ABOUT YOU</p>
+      <h2>Some people make<br>ordinary days <em>feel special.</em></h2>
+
+      <p class="body-copy">
+        Hari ini, Yeli merayakan seseorang yang punya tempat istimewa
+        di hidup Yeli. Jadi, Yeli kumpulin sedikit kenangan, hal-hal kecil,
+        dan beberapa kata yang ingin Yeli sampaikan.
+      </p>
+
+      <span class="tiny-flower" aria-hidden="true">✿</span>
+    </section>
+
+    <!-- CHAPTER MUSIC -->
+    <section class="music-section section" id="our-song">
+      <p class="eyebrow">A LITTLE SONG FOR YOU</p>
+
+      <h2>A song that<br><em>reminds me of you.</em></h2>
+
+      <p class="body-copy">
+        Ada satu lagu yang ingin menemani perjalanan kecil Kilani
+        di dunia ini. Putar kalau Kilani mau, ya. ♡
+      </p>
+
+      <div class="spotify-player">
+        <iframe
+          title="Semua Aku Dirayakan — Nadin Amizah"
+          src="https://open.spotify.com/embed/track/2x3vwXWuecPrRqgEUuSUJA?utm_source=generator"
+          width="100%"
+          height="152"
+          frameborder="0"
+          allow="autoplay; clipboard-write; encrypted-media; fullscreen; picture-in-picture"
+          loading="lazy">
+        </iframe>
+      </div>
+
+      <p class="music-note">a little melody, just for this moment ✧</p>
+    </section>
+
+    <!-- CHAPTER 01 — GALLERY -->
+    <section class="gallery-section section" id="gallery">
+      <div class="section-heading">
+        <div>
+          <p class="eyebrow">CHAPTER 01 · THE LITTLE MOMENTS</p>
+          <h2>A gallery of <em>you.</em></h2>
+        </div>
+
+        <p class="heading-note">
+          A few moments I want<br>to keep close. ♡
+        </p>
+      </div>
+
+      <div class="gallery-grid" id="galleryGrid" aria-label="Galeri foto"></div>
+
+      <p class="gallery-footnote">tap a photo to see it a little closer ✧</p>
+    </section>
+
+    <!-- CHAPTER 02 — TWENTY LITTLE THINGS -->
+    <section class="things-section section" id="little-things">
+      <div class="center-heading">
+        <p class="eyebrow">CHAPTER 02 · A LIST FROM THE HEART</p>
+        <h2>20 little things<br><em>about you.</em></h2>
+
+        <p class="body-copy">
+          Dua puluh hal kecil untuk merayakan dua puluh tahun Kilani.
+          Buka satu per satu, ya.
+        </p>
+      </div>
+
+      <div class="things-grid" id="thingsGrid"></div>
+      <p class="tap-hint">✧ tap each card ✧</p>
+    </section>
+
+    <!-- CHAPTER 03 — EVEN FROM AFAR -->
+    <section class="distance-section section" id="distance">
+
+      <div class="distance-art" aria-label="Dua rumah berjauhan di bawah langit malam">
+
+        <div class="night-glow" aria-hidden="true"></div>
+
+        <div class="moon" aria-hidden="true">☾</div>
+
+        <div class="star star-a" aria-hidden="true">✦</div>
+        <div class="star star-b" aria-hidden="true">✧</div>
+        <div class="star star-c" aria-hidden="true">✧</div>
+        <div class="star star-d" aria-hidden="true">✦</div>
+
+        <div class="dotted-path" aria-hidden="true"></div>
+
+        <!-- RUMAH COWOK -->
+        <button
+          class="little-house house-a"
+          id="distanceHomeBoy"
+          type="button"
+          aria-label="Tampilkan karakter cowok"
+          aria-pressed="false">
+
+          <span class="house-structure" aria-hidden="true">
+            <span class="house-roof"></span>
+
+            <span class="house-wall">
+              <span class="house-window"></span>
+              <span class="house-door"></span>
+            </span>
+          </span>
+
+          <span class="distance-character boy-character" aria-hidden="true">
+            <span class="person-hair"></span>
+            <span class="person-head"></span>
+            <span class="person-body"></span>
+            <span class="person-arm arm-left"></span>
+            <span class="person-arm arm-right"></span>
+            <span class="person-leg leg-left"></span>
+            <span class="person-leg leg-right"></span>
+          </span>
+
+          <span class="distance-greeting" aria-hidden="true">
+            hello ♡
+          </span>
+
+        </button>
+
+        <!-- RUMAH CEWEK -->
+        <button
+          class="little-house house-b"
+          id="distanceHomeGirl"
+          type="button"
+          aria-label="Tampilkan karakter cewek"
+          aria-pressed="false">
+
+          <span class="house-structure" aria-hidden="true">
+            <span class="house-roof"></span>
+
+            <span class="house-wall">
+              <span class="house-window"></span>
+              <span class="house-door"></span>
+            </span>
+          </span>
+
+          <span class="distance-character girl-character" aria-hidden="true">
+            <span class="person-hair"></span>
+            <span class="person-head"></span>
+            <span class="person-body"></span>
+            <span class="person-arm arm-left"></span>
+            <span class="person-arm arm-right"></span>
+            <span class="person-leg leg-left"></span>
+            <span class="person-leg leg-right"></span>
+          </span>
+
+          <span class="distance-greeting" aria-hidden="true">
+            hello ♡
+          </span>
+
+        </button>
+
+        <p class="distance-art-hint" id="distanceHint" aria-live="polite">
+          tap a little home to say hello ✧
+        </p>
+
+      </div>
+
+      <!-- TEKS CHAPTER 03 -->
+      <div class="distance-copy">
+
+        <p class="eyebrow">
+          CHAPTER 03 · EVEN FROM AFAR
+        </p>
+
+        <h2>
+          Across the<br>
+          <em>distance.</em>
+        </h2>
+
+        <p class="body-copy">
+          Kadang Yeli berharap jarak bukan bagian dari cerita kita.
+          Ada banyak momen sederhana yang rasanya akan jauh lebih
+          menyenangkan kalau bisa kita jalani di tempat yang sama.
+          Bisa bertemu tanpa harus merencanakannya jauh-jauh hari,
+          menghabiskan waktu bersama, atau sekadar duduk bersebelahan
+          tanpa perlu memikirkan kapan harus berpisah lagi.
+        </p>
+
+        <p class="body-copy">
+          Tapi untuk sekarang, kita punya cara sendiri untuk tetap
+          berbagi cerita. Lewat pesan, panggilan, obrolan sebelum tidur,
+          sampai lagu-lagu yang punya cerita tersendiri. Mungkin memang
+          belum semuanya bisa kita lakukan secara langsung, tapi Yeli
+          berharap hal-hal kecil itu tetap menjadi kenangan baik yang
+          bisa kita simpan.
+        </p>
+
+        <p class="body-copy">
+          Semoga suatu hari nanti, jarak bukan lagi sesuatu yang harus
+          kita hitung. Semoga ada lebih banyak cerita yang bisa kita buat
+          secara langsung, lebih banyak tempat yang bisa kita kunjungi,
+          dan lebih banyak waktu yang nggak perlu diakhiri dengan ucapan
+          sampai jumpa.
+        </p>
+
+        <span class="distance-signoff">
+          until the next hello ♡
+        </span>
+
+      </div>
+    </section>
+
+    <!-- CHAPTER 04 — MAKE A WISH -->
+    <section class="wish-section section" id="wish">
+      <p class="eyebrow">CHAPTER 04 · MAKE A WISH</p>
+      <h2>One wish, just <em>for you.</em></h2>
+
+      <p class="body-copy">
+        Sebelum meniup lilin, tulis satu harapan kecil yang ingin
+        kamu titipkan untuk usia 20 tahun ini.
+      </p>
+
+      <div class="wish-input-card">
+        <label class="wish-input-label" for="wishInputV2">
+          What's one thing you wish for? ♡
+        </label>
+
+        <textarea
+          id="wishInputV2"
+          maxlength="500"
+          rows="4"
+          placeholder="Aku berharap..."
+          aria-describedby="wishStatusV2"></textarea>
+
+        <div class="wish-input-meta">
+          <span id="wishStatusV2" role="status">
+            Harapanmu akan tersimpan di browser ini.
+          </span>
+
+          <span id="wishCountV2">0 / 500</span>
+        </div>
+      </div>
+
+      <p class="wish-instruction">
+        ✧ Pejamkan mata sebentar setelah selesai menulis.
+      </p>
+
+      <!-- KUE DAN LILIN -->
+      <div class="cake-wrap">
+        <div class="candle">
+          <div class="flame" id="wishFlameV2"></div>
+
+          <div class="wind" aria-hidden="true">
+            <span></span>
+            <span></span>
+            <span></span>
+          </div>
+
+          <div class="smoke" id="wishSmokeV2"></div>
+          <div class="wick"></div>
+        </div>
+
+        <div class="cake-top"></div>
+        <div class="cake-middle"></div>
+        <div class="cake-bottom"></div>
+        <div class="cake-plate"></div>
+
+        <div class="cake-decoration">♡　✿　♡</div>
+      </div>
+
+      <!-- TOMBOL TIUP LILIN -->
+      <button
+        class="pill-button"
+        id="wishButtonV2"
+        type="button"
+        disabled>
+        Tiup lilinnya ✧
+      </button>
+
+      <!-- UCAPAN SETELAH LILIN PADAM -->
+      <div
+        class="wish-message"
+        id="wishMessageV2"
+        aria-live="polite"
+        hidden>
+      </div>
+    </section>
+
+    <!-- CHAPTER 05 — LETTER -->
+    <section class="letter-section section" id="letter">
+      <p class="eyebrow">CHAPTER 05 · OPEN WHEN YOU'RE READY</p>
+      <h2>A little letter<br><em>for you.</em></h2>
+
+      <p class="body-copy">
+        Ada beberapa kata yang Yeli simpan khusus untuk hari ini.
+      </p>
+
+      <button
+        class="envelope-button"
+        id="openLetter"
+        type="button"
+        aria-expanded="false"
+        aria-controls="keepsakeStage">
+
+        <span class="envelope" id="envelopeVisual" aria-hidden="true">
+          <span class="envelope-heart">♡</span>
+        </span>
+
+        <span class="envelope-decoration flower-a" aria-hidden="true">✿</span>
+        <span class="envelope-decoration sparkle-a" aria-hidden="true">✧</span>
+        <span class="envelope-decoration flower-b" aria-hidden="true">❀</span>
+        <span class="envelope-decoration sparkle-b" aria-hidden="true">✦</span>
+
+        <span class="envelope-label">open your letter</span>
+      </button>
+
+      <div class="keepsake-stage" id="keepsakeStage" hidden>
+        <button
+          class="focus-backdrop"
+          id="focusBackdrop"
+          type="button"
+          aria-label="Klik sekali untuk mengembalikan foto dan surat, klik lagi untuk menutup">
+        </button>
+
+        <div class="keepsake-sparkles" aria-hidden="true">
+          <i>✧</i><i>✦</i><i>✧</i><i>✦</i><i>✧</i><i>✦</i>
+        </div>
+
+        <span class="keepsake-petal petal-one" aria-hidden="true">✿</span>
+        <span class="keepsake-petal petal-two" aria-hidden="true">❀</span>
+        <span class="keepsake-petal petal-three" aria-hidden="true">✽</span>
+
+        <!-- FOTO POLAROID -->
+        <button
+          class="polaroid-card"
+          id="polaroidCard"
+          type="button"
+          aria-pressed="false">
+
+          <span class="polaroid-photo-wrap">
+            <img
+              src="assets/images/foto-memorable.jpg"
+              id="memoryPhoto"
+              alt="Salah satu kenangan favorit kita">
+
+            <span class="memory-photo-placeholder" id="memoryPhotoFallback" hidden>
+              <b>♡</b>
+              Tambahkan foto memorable di sini
+            </span>
+          </span>
+
+          <span class="polaroid-caption">
+            Yeli seneng banget pas momen ini sayangg, bener-bener memorable buat Yeli. ♡
+          </span>
+        </button>
+
+        <!-- SURAT -->
+        <article
+          class="letter-paper"
+          id="letterPaper"
+          tabindex="0"
+          role="button"
+          aria-label="Buka dan baca surat ulang tahun"
+          aria-pressed="false">
+
+          <p class="letter-date">26 · 12 · 2026</p>
+          <h3>Untuk <span id="letterRecipient">Kilani</span>,</h3>
+
+          <div id="letterBody" class="letter-body"></div>
+
+          <p class="letter-ending">
+            with all my love,<br>
+            <span id="senderName">namamu</span> ♡
+          </p>
+        </article>
+      </div>
+    </section>
+
+    <!-- LAST SURPRISE — BANDA NEIRA -->
+    <section class="song-reveal section" id="songReveal" hidden>
+      <div class="song-reveal-content">
+
+        <div class="song-stars" aria-hidden="true">
+          <span>✧</span>
+          <span>✦</span>
+          <span>♡</span>
+          <span>✧</span>
+          <span>✦</span>
+        </div>
+
+        <p class="eyebrow">ONE LAST THING · JUST FOR YOU</p>
+
+        <h2>One more song,<br><em>just for us.</em></h2>
+
+        <div class="song-divider" aria-hidden="true">
+          <span>✧</span>
+          <span>♡</span>
+          <span>✧</span>
+        </div>
+
+        <p class="song-reveal-text">
+          Ada satu lagu lagi yang pengen Yeli putar buat Kilani.
+          Mungkin Kilani sudah sangat familiar dengan lagu ini.
+          Lagu yang sering Yeli nyanyiin sebelum Kilani bobo,
+          dan yang selalu punya tempat tersendiri dalam cerita kita.
+        </p>
+
+        <p class="song-reveal-text">
+          Kali ini, Yeli nggak mau menyanyikannya.
+          Yeli cuma ingin kita mendengarkannya sekali lagi,
+          sambil mengingat semua cerita kecil yang pernah kita bagi.
+        </p>
+
+        <!-- SPOTIFY SONG CARD -->
+        <div class="final-song-card">
+
+          <div class="final-song-heading">
+            <span class="final-song-icon" aria-hidden="true">♫</span>
+
+            <div>
+              <p class="final-song-label">A SONG FOR US</p>
+              <h3>Sampai Jadi Debu</h3>
+              <p class="final-song-artist">Banda Neira</p>
+            </div>
+          </div>
+
+          <div class="final-song-player">
+            <iframe
+              title="Sampai Jadi Debu — Banda Neira"
+              src="https://open.spotify.com/embed/track/0ROj512WvJ1eqeELd7MEdJ?utm_source=generator"
+              width="100%"
+              height="152"
+              frameborder="0"
+              allow="autoplay; clipboard-write; encrypted-media; fullscreen; picture-in-picture"
+              loading="lazy">
+            </iframe>
+          </div>
+
+          <p class="final-song-note">
+            press play when you're ready ♡
+          </p>
+        </div>
+
+        <!-- FINAL MESSAGE -->
+        <div class="song-goodnight">
+          <p class="song-goodnight-label">AND ONE LAST THING</p>
+
+          <p>
+            Terima kasih sudah menjadi bagian dari cerita Yeli.
+            Semoga hari ini membawa banyak hal baik untuk Kilani,
+            dan semoga setelah semua lagu ini selesai, Kilani bisa
+            tidur dengan hati yang tenang.
+          </p>
+
+          <p class="song-goodnight-signoff">
+            Selamat ulang tahun sekali lagi. Good night, Kilani. ♡
+          </p>
+        </div>
+
+        <p class="song-closing">
+          some songs become memories,<br>
+          and this one will always be one of ours. ♡
+        </p>
+
+      </div>
+    </section>
+
+    <!-- FOOTER -->
+    <footer class="footer">
+      <div class="footer-flower" aria-hidden="true">✿</div>
+      <p>made with love, just for you.</p>
+      <span id="footerName">A Little World About You · 2026</span>
+    </footer>
+  </main>
+
+  <!-- LIGHTBOX -->
+  <div
+    class="lightbox"
+    id="lightbox"
+    role="dialog"
+    aria-modal="true"
+    aria-label="Foto lebih besar"
+    hidden>
+
+    <button
+      class="lightbox-close"
+      id="lightboxClose"
+      type="button"
+      aria-label="Tutup foto">×</button>
+
+    <img id="lightboxImage" alt="Foto kenangan">
+    <p id="lightboxCaption"></p>
+  </div>
+
+  <!-- =========================================
+       CHAPTER 04 — SAVE WISH + BLOW THE CANDLE
+  ========================================== -->
+  <script>
+    (() => {
+      const wishInput = document.getElementById("wishInputV2");
+      const wishStatus = document.getElementById("wishStatusV2");
+      const wishCount = document.getElementById("wishCountV2");
+      const wishButton = document.getElementById("wishButtonV2");
+      const wishMessage = document.getElementById("wishMessageV2");
+      const candle = document.querySelector(".candle");
+      const flame = document.getElementById("wishFlameV2");
+      const smoke = document.getElementById("wishSmokeV2");
+
+      if (
+        !wishInput ||
+        !wishButton ||
+        !candle ||
+        !flame ||
+        !smoke ||
+        !wishMessage
+      ) {
+        return;
+      }
+
+      const wishKey = "alwy_wish_20261226";
+      const blownKey = "alwy_wish_blown_20261226";
+
+      let blowTimer = null;
+      let isBlown = false;
+
+      const readSavedValue = (key) => {
+        try {
+          return window.localStorage.getItem(key);
+        } catch (error) {
+          return null;
+        }
+      };
+
+      const saveValue = (key, value) => {
+        try {
+          window.localStorage.setItem(key, value);
+          return true;
+        } catch (error) {
+          return false;
+        }
+      };
+
+      const savedWish = readSavedValue(wishKey) || "";
+      wishInput.value = savedWish;
+
+      const updateWishInput = () => {
+        const value = wishInput.value.trim();
+
+        if (wishCount) {
+          wishCount.textContent = `${wishInput.value.length} / 500`;
+        }
+
+        wishButton.disabled = value.length === 0;
+
+        if (value.length > 0) {
+          const saved = saveValue(wishKey, wishInput.value);
+
+          if (wishStatus) {
+            wishStatus.textContent = saved
+              ? "Harapanmu sudah tersimpan di browser ini. ♡"
+              : "Penyimpanan browser tidak tersedia, tapi harapanmu tetap ada selama halaman terbuka.";
+          }
+        } else if (wishStatus) {
+          wishStatus.textContent =
+            "Tulis harapanmu dulu, ya. Harapan ini disimpan di browser ini.";
+        }
+      };
+
+      const showWishAfterBlowing = () => {
+        const wish = wishInput.value.trim();
+
+        wishMessage.replaceChildren();
+
+        const firstLine = document.createElement("span");
+        firstLine.textContent = "Harapan Kilani: “" + wish + "”";
+
+        const secondLine = document.createElement("span");
+        secondLine.textContent =
+          "Semoga harapan baikmu menemukan jalannya, satu per satu. ♡";
+
+        wishMessage.append(firstLine, secondLine);
+        wishMessage.hidden = false;
+      };
+
+      const relightCandle = () => {
+        window.clearTimeout(blowTimer);
+
+        isBlown = false;
+
+        candle.classList.remove("is-blowing");
+        flame.classList.remove("is-out");
+        smoke.classList.remove("is-visible");
+
+        wishMessage.hidden = true;
+        wishMessage.replaceChildren();
+
+        saveValue(blownKey, "false");
+
+        wishButton.textContent = "Tiup lilinnya ✧";
+
+        updateWishInput();
+      };
+
+      const blowCandle = () => {
+        if (!wishInput.value.trim()) return;
+
+        isBlown = true;
+
+        saveValue(blownKey, "true");
+
+        wishButton.disabled = false;
+        wishButton.textContent = "Nyalakan lagi ✧";
+
+        candle.classList.remove("is-blowing");
+        flame.classList.remove("is-out");
+        smoke.classList.remove("is-visible");
+
+        void candle.offsetWidth;
+
+        candle.classList.add("is-blowing");
+
+        window.clearTimeout(blowTimer);
+
+        blowTimer = window.setTimeout(() => {
+          flame.classList.add("is-out");
+          smoke.classList.add("is-visible");
+
+          showWishAfterBlowing();
+        }, 420);
+      };
+
+      wishInput.addEventListener("input", updateWishInput);
+
+      wishButton.addEventListener("click", () => {
+        if (isBlown) {
+          relightCandle();
+        } else {
+          blowCandle();
+        }
+      });
+
+      isBlown = readSavedValue(blownKey) === "true";
+
+      if (isBlown && savedWish.trim()) {
+        candle.classList.add("is-blowing");
+        flame.classList.add("is-out");
+
+        wishButton.disabled = false;
+        wishButton.textContent = "Nyalakan lagi ✧";
+
+        showWishAfterBlowing();
+      } else {
+        isBlown = false;
+        updateWishInput();
+      }
+    })();
+
+    // =========================================
+    // AFTER THE LETTER — REVEAL THE FINAL SONG
+    // =========================================
+    (() => {
+      const keepsakeStage = document.getElementById("keepsakeStage");
+      const polaroidCard = document.getElementById("polaroidCard");
+      const letterPaper = document.getElementById("letterPaper");
+      const songReveal = document.getElementById("songReveal");
+
+      if (
+        !keepsakeStage ||
+        !polaroidCard ||
+        !letterPaper ||
+        !songReveal
+      ) {
+        return;
+      }
+
+      let photoWasOpened = false;
+      let letterWasOpened = false;
+      let songWasRevealed = false;
+
+      polaroidCard.addEventListener("click", () => {
+        photoWasOpened = true;
+      });
+
+      letterPaper.addEventListener("click", () => {
+        letterWasOpened = true;
+      });
+
+      const revealSongIfReady = () => {
+        if (
+          songWasRevealed ||
+          !photoWasOpened ||
+          !letterWasOpened ||
+          !keepsakeStage.hidden
+        ) {
+          return;
+        }
+
+        songWasRevealed = true;
+        songReveal.hidden = false;
+
+        window.setTimeout(() => {
+          songReveal.scrollIntoView({
+            behavior: "smooth",
+            block: "start"
+          });
+        }, 350);
+      };
+
+      const observer = new MutationObserver(revealSongIfReady);
+
+      observer.observe(keepsakeStage, {
+        attributes: true,
+        attributeFilter: ["hidden"]
+      });
+    })();
+  </script>
+
+</body>
+</html>
